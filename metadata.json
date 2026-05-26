@@ -1,6 +1,0 @@
-{
-  "name": "The Saranga",
-  "description": "Premium pure veg fine Indian cuisine restaurant in Naraingarh, Haryana.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
